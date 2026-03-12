@@ -3,7 +3,7 @@
   "DLSVersion_LastSaved": "2.1.6",
   "DLSVersion_EarliestCompatible": "2.0.0",
   "CreationTime": "2026-02-19T15:43:59.179+01:00",
-  "LastSaveTime": "2026-03-12T16:53:45.474+01:00",
+  "LastSaveTime": "2026-03-12T17:25:47.562+01:00",
   "Prefs_MainPinNamesDisplayMode": 1,
   "Prefs_ChipPinNamesDisplayMode": 1,
   "Prefs_GridDisplayMode": 1,
@@ -65,7 +65,7 @@
     "ORAM4K",
     "ORAM32K",
     "PC",
-    "ROM2K"
+    "ROM32K"
   ],
   "StarredList":[
     {
@@ -109,16 +109,16 @@
       "IsCollection":false
     },
     {
-      "Name":"ORAM4K",
-      "IsCollection":false
-    },
-    {
       "Name":"ROM 256×16",
       "IsCollection":false
     },
     {
-      "Name":"ROM2K",
+      "Name":"ROM32K",
       "IsCollection":false
+    },
+    {
+      "Name":"DISPLAY",
+      "IsCollection":true
     }
   ],
   "ChipCollections":[
@@ -139,7 +139,7 @@
     },
     {
       "Chips":["7-SEGMENT","DOT DISPLAY","RGB DISPLAY","LED"],
-      "IsToggledOpen":true,
+      "IsToggledOpen":false,
       "Name":"DISPLAY"
     },
     {
@@ -168,7 +168,7 @@
       "Name":"MUX"
     },
     {
-      "Chips":["BUZZER","ALU","CLA-ADD16","AND3-1","AND4-1","CLA-ADD","CLA-ADD16-N","D-LATCH","D-FLIP-FLOP","REG1","REG8","REG16","RAM8","1","RAM64","RAM512","RAM4K","RAM16K","ORAM256","ORAM512","ORAM4K","ORAM32K","PC"],
+      "Chips":["BUZZER","ALU","CLA-ADD16","AND3-1","AND4-1","CLA-ADD","CLA-ADD16-N","D-LATCH","D-FLIP-FLOP","REG1","REG8","REG16","RAM8","1","RAM64","RAM512","RAM4K","RAM16K","ORAM256","ORAM512","ORAM4K","ORAM32K","PC","ROM32K"],
       "IsToggledOpen":true,
       "Name":"OTHER"
     }
