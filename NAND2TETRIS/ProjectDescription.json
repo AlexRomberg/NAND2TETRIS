@@ -12,7 +12,7 @@
   "Prefs_SimPaused": false,
   "Prefs_SimTargetStepsPerSecond": 1000,
   "Prefs_SimStepsPerClockTick": 250,
-  "AllCustomChipNames":[
+  "AllCustomChipNames": [
     "NOT",
     "OR",
     "AND",
@@ -63,114 +63,203 @@
     "ORAM256",
     "ORAM512",
     "ORAM4K",
-    "ORAM32K",
+    "ORAM16K",
     "PC",
     "ROM32K"
   ],
-  "StarredList":[
+  "StarredList": [
     {
-      "Name":"IN/OUT",
-      "IsCollection":true
+      "Name": "IN/OUT",
+      "IsCollection": true
     },
     {
-      "Name":"BUS",
-      "IsCollection":true
+      "Name": "BUS",
+      "IsCollection": true
     },
     {
-      "Name":"LOGIC",
-      "IsCollection":true
+      "Name": "LOGIC",
+      "IsCollection": true
     },
     {
-      "Name":"LOGIC8",
-      "IsCollection":true
+      "Name": "LOGIC8",
+      "IsCollection": true
     },
     {
-      "Name":"LOGIC16",
-      "IsCollection":true
+      "Name": "LOGIC16",
+      "IsCollection": true
     },
     {
-      "Name":"MUX",
-      "IsCollection":true
+      "Name": "MUX",
+      "IsCollection": true
     },
     {
-      "Name":"ALU",
-      "IsCollection":false
+      "Name": "ALU",
+      "IsCollection": false
     },
     {
-      "Name":"ORAM32K",
-      "IsCollection":false
+      "Name": "ORAM16K",
+      "IsCollection": false
     },
     {
-      "Name":"PC",
-      "IsCollection":false
+      "Name": "PC",
+      "IsCollection": false
     },
     {
-      "Name":"REG16",
-      "IsCollection":false
+      "Name": "REG16",
+      "IsCollection": false
     },
     {
-      "Name":"ROM 256×16",
-      "IsCollection":false
+      "Name": "ROM 256×16",
+      "IsCollection": false
     },
     {
-      "Name":"ROM32K",
-      "IsCollection":false
+      "Name": "ROM32K",
+      "IsCollection": false
     },
     {
-      "Name":"DISPLAY",
-      "IsCollection":true
+      "Name": "DISPLAY",
+      "IsCollection": true
     }
   ],
-  "ChipCollections":[
+  "ChipCollections": [
     {
-      "Chips":["CLOCK","PULSE","KEY","3-STATE BUFFER"],
-      "IsToggledOpen":false,
-      "Name":"BASIC"
+      "Chips": [
+        "CLOCK",
+        "PULSE",
+        "KEY",
+        "3-STATE BUFFER"
+      ],
+      "IsToggledOpen": false,
+      "Name": "BASIC"
     },
     {
-      "Chips":["IN-1","IN-4","IN-8","OUT-1","OUT-4","OUT-8"],
-      "IsToggledOpen":false,
-      "Name":"IN/OUT"
+      "Chips": [
+        "IN-1",
+        "IN-4",
+        "IN-8",
+        "OUT-1",
+        "OUT-4",
+        "OUT-8"
+      ],
+      "IsToggledOpen": false,
+      "Name": "IN/OUT"
     },
     {
-      "Chips":["1-4BIT","1-8BIT","1-16BIT","4-8BIT","4-1BIT","8-4BIT","8-1BIT","16-1BIT","BUS-1","BUS-4","BUS-8"],
-      "IsToggledOpen":false,
-      "Name":"BUS"
+      "Chips": [
+        "1-4BIT",
+        "1-8BIT",
+        "1-16BIT",
+        "4-8BIT",
+        "4-1BIT",
+        "8-4BIT",
+        "8-1BIT",
+        "16-1BIT",
+        "BUS-1",
+        "BUS-4",
+        "BUS-8"
+      ],
+      "IsToggledOpen": false,
+      "Name": "BUS"
     },
     {
-      "Chips":["7-SEGMENT","DOT DISPLAY","RGB DISPLAY","LED"],
-      "IsToggledOpen":false,
-      "Name":"DISPLAY"
+      "Chips": [
+        "7-SEGMENT",
+        "DOT DISPLAY",
+        "RGB DISPLAY",
+        "LED"
+      ],
+      "IsToggledOpen": false,
+      "Name": "DISPLAY"
     },
     {
-      "Chips":["ROM 256×16"],
-      "IsToggledOpen":true,
-      "Name":"MEMORY"
+      "Chips": [
+        "ROM 256×16"
+      ],
+      "IsToggledOpen": true,
+      "Name": "MEMORY"
     },
     {
-      "Chips":["NOT","AND","OR","NAND","XOR","NOR","HALF ADDER","FULL ADDER"],
-      "IsToggledOpen":false,
-      "Name":"LOGIC"
+      "Chips": [
+        "NOT",
+        "AND",
+        "OR",
+        "NAND",
+        "XOR",
+        "NOR",
+        "HALF ADDER",
+        "FULL ADDER"
+      ],
+      "IsToggledOpen": false,
+      "Name": "LOGIC"
     },
     {
-      "Chips":["NOT8","OR8","AND8","ADD8","OR8WAY"],
-      "IsToggledOpen":false,
-      "Name":"LOGIC8"
+      "Chips": [
+        "NOT8",
+        "OR8",
+        "AND8",
+        "ADD8",
+        "OR8WAY"
+      ],
+      "IsToggledOpen": false,
+      "Name": "LOGIC8"
     },
     {
-      "Chips":["NOT16","OR16","AND16","ANY16","ADD16","INC16"],
-      "IsToggledOpen":false,
-      "Name":"LOGIC16"
+      "Chips": [
+        "NOT16",
+        "OR16",
+        "AND16",
+        "ANY16",
+        "ADD16",
+        "INC16"
+      ],
+      "IsToggledOpen": false,
+      "Name": "LOGIC16"
     },
     {
-      "Chips":["MUX","DMUX","MUX8","DMUX8","DMUX4WAY","DMUX8WAY","MUX4WAY16","MUX8WAY16","MUX16","DMUX16"],
-      "IsToggledOpen":false,
-      "Name":"MUX"
+      "Chips": [
+        "MUX",
+        "DMUX",
+        "MUX8",
+        "DMUX8",
+        "DMUX4WAY",
+        "DMUX8WAY",
+        "MUX4WAY16",
+        "MUX8WAY16",
+        "MUX16",
+        "DMUX16"
+      ],
+      "IsToggledOpen": false,
+      "Name": "MUX"
     },
     {
-      "Chips":["BUZZER","ALU","CLA-ADD16","AND3-1","AND4-1","CLA-ADD","CLA-ADD16-N","D-LATCH","D-FLIP-FLOP","REG1","REG8","REG16","RAM8","1","RAM64","RAM512","RAM4K","RAM16K","ORAM256","ORAM512","ORAM4K","ORAM32K","PC","ROM32K"],
-      "IsToggledOpen":true,
-      "Name":"OTHER"
+      "Chips": [
+        "BUZZER",
+        "ALU",
+        "CLA-ADD16",
+        "AND3-1",
+        "AND4-1",
+        "CLA-ADD",
+        "CLA-ADD16-N",
+        "D-LATCH",
+        "D-FLIP-FLOP",
+        "REG1",
+        "REG8",
+        "REG16",
+        "RAM8",
+        "1",
+        "RAM64",
+        "RAM512",
+        "RAM4K",
+        "RAM16K",
+        "ORAM256",
+        "ORAM512",
+        "ORAM4K",
+        "ORAM16K",
+        "PC",
+        "ROM32K"
+      ],
+      "IsToggledOpen": true,
+      "Name": "OTHER"
     }
   ]
 }
