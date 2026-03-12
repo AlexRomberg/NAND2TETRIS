@@ -1,0 +1,186 @@
+{
+  "DLSVersion": "2.1.6",
+  "Name": "INC16",
+  "NameLocation": 0,
+  "ChipType": 0,
+  "Size": {
+    "x": 0.875,
+    "y": 1.25
+  },
+  "Colour": {
+    "r": 0.445660442,
+    "g": 0.7351513,
+    "b": 0.581933856,
+    "a": 1
+  },
+  "InputPins":[
+    {
+      "Name":"IN B",
+      "ID":1152155341,
+      "Position":{
+        "x":-5.375,
+        "y":1.0625
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    },
+    {
+      "Name":"IN A",
+      "ID":219932714,
+      "Position":{
+        "x":-5.375,
+        "y":0.5625
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    }
+  ],
+  "OutputPins":[
+    {
+      "Name":"OVERFLOW",
+      "ID":297442630,
+      "Position":{
+        "x":-0.5,
+        "y":2.1875
+      },
+      "BitCount":1,
+      "Colour":0,
+      "ValueDisplayMode":0
+    },
+    {
+      "Name":"OUT B",
+      "ID":963323675,
+      "Position":{
+        "x":-0.5,
+        "y":1.3125
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    },
+    {
+      "Name":"OUT A",
+      "ID":828194182,
+      "Position":{
+        "x":-0.5,
+        "y":0.3125
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    }
+  ],
+  "SubChips":[
+    {
+      "Name":"ADD16",
+      "ID":1968140765,
+      "Label":"",
+      "Position":{
+        "x":-2.5525,
+        "y":1.1875
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":1137404765},{"PinColour":0,"PinID":5338870},{"PinColour":0,"PinID":1581498110}],
+      "InternalData":null
+    },
+    {
+      "Name":"NOT",
+      "ID":110192422,
+      "Label":"1",
+      "Position":{
+        "x":-4.5775,
+        "y":0.0625
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":600920093}],
+      "InternalData":null
+    }
+  ],
+  "Wires":[
+    {
+      "SourcePinAddress":{
+        "PinID":600920093,
+        "PinOwnerID":110192422
+      },
+      "TargetPinAddress":{
+        "PinID":992374802,
+        "PinOwnerID":1968140765
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":-3.625,"y":0.0625},{"x":-3.625,"y":0.1875},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":219932714
+      },
+      "TargetPinAddress":{
+        "PinID":1794229307,
+        "PinOwnerID":1968140765
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":1152155341
+      },
+      "TargetPinAddress":{
+        "PinID":381101178,
+        "PinOwnerID":1968140765
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":1581498110,
+        "PinOwnerID":1968140765
+      },
+      "TargetPinAddress":{
+        "PinID":0,
+        "PinOwnerID":828194182
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":5338870,
+        "PinOwnerID":1968140765
+      },
+      "TargetPinAddress":{
+        "PinID":0,
+        "PinOwnerID":963323675
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":1137404765,
+        "PinOwnerID":1968140765
+      },
+      "TargetPinAddress":{
+        "PinID":0,
+        "PinOwnerID":297442630
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    }
+  ],
+  "Displays": null
+}

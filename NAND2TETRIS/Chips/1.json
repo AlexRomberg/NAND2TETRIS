@@ -1,0 +1,60 @@
+{
+  "DLSVersion": "2.1.6",
+  "Name": "1",
+  "NameLocation": 0,
+  "ChipType": 0,
+  "Size": {
+    "x": 0.37,
+    "y": 0.375
+  },
+  "Colour": {
+    "r": 0.596509755,
+    "g": 0.7851835,
+    "b": 0.6440418,
+    "a": 1
+  },
+  "InputPins":[],
+  "OutputPins":[
+    {
+      "Name":"OUT",
+      "ID":1637639055,
+      "Position":{
+        "x":-5.125,
+        "y":-6.9375
+      },
+      "BitCount":1,
+      "Colour":0,
+      "ValueDisplayMode":0
+    }
+  ],
+  "SubChips":[
+    {
+      "Name":"NOT",
+      "ID":1294733558,
+      "Label":"",
+      "Position":{
+        "x":-6.4525,
+        "y":-6.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":600920093}],
+      "InternalData":null
+    }
+  ],
+  "Wires":[
+    {
+      "SourcePinAddress":{
+        "PinID":600920093,
+        "PinOwnerID":1294733558
+      },
+      "TargetPinAddress":{
+        "PinID":0,
+        "PinOwnerID":1637639055
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    }
+  ],
+  "Displays": null
+}

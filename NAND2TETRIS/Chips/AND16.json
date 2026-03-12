@@ -1,0 +1,197 @@
+{
+  "DLSVersion": "2.1.6",
+  "Name": "AND16",
+  "NameLocation": 0,
+  "ChipType": 0,
+  "Size": {
+    "x": 0.875,
+    "y": 2.0
+  },
+  "Colour": {
+    "r": 0.646178842,
+    "g": 0.583620846,
+    "b": 0.5045564,
+    "a": 1
+  },
+  "InputPins":[
+    {
+      "Name":"IN BB",
+      "ID":964818224,
+      "Position":{
+        "x":-0.875,
+        "y":0.0625
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    },
+    {
+      "Name":"IN BA",
+      "ID":1191873376,
+      "Position":{
+        "x":-0.875,
+        "y":-0.4375
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    },
+    {
+      "Name":"IN AB",
+      "ID":278210096,
+      "Position":{
+        "x":-0.875,
+        "y":-1.0625
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    },
+    {
+      "Name":"IN AA",
+      "ID":1479832971,
+      "Position":{
+        "x":-0.875,
+        "y":-1.5625
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    }
+  ],
+  "OutputPins":[
+    {
+      "Name":"OUT",
+      "ID":879060230,
+      "Position":{
+        "x":3.625,
+        "y":-0.1875
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    },
+    {
+      "Name":"OUT",
+      "ID":1500156511,
+      "Position":{
+        "x":3.625,
+        "y":-1.3125
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    }
+  ],
+  "SubChips":[
+    {
+      "Name":"AND8",
+      "ID":2137268961,
+      "Label":"",
+      "Position":{
+        "x":1.7475,
+        "y":-0.1875
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":700662190}],
+      "InternalData":null
+    },
+    {
+      "Name":"AND8",
+      "ID":1180133099,
+      "Label":"",
+      "Position":{
+        "x":1.7475,
+        "y":-1.3125
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":700662190}],
+      "InternalData":null
+    }
+  ],
+  "Wires":[
+    {
+      "SourcePinAddress":{
+        "PinID":700662190,
+        "PinOwnerID":2137268961
+      },
+      "TargetPinAddress":{
+        "PinID":0,
+        "PinOwnerID":879060230
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":700662190,
+        "PinOwnerID":1180133099
+      },
+      "TargetPinAddress":{
+        "PinID":0,
+        "PinOwnerID":1500156511
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":1191873376
+      },
+      "TargetPinAddress":{
+        "PinID":853464096,
+        "PinOwnerID":1180133099
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":964818224
+      },
+      "TargetPinAddress":{
+        "PinID":853464096,
+        "PinOwnerID":2137268961
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":278210096
+      },
+      "TargetPinAddress":{
+        "PinID":1974068913,
+        "PinOwnerID":2137268961
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":1479832971
+      },
+      "TargetPinAddress":{
+        "PinID":1974068913,
+        "PinOwnerID":1180133099
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":1.25,"y":-1.5625},{"x":0.0,"y":0.0}]
+    }
+  ],
+  "Displays": null
+}
