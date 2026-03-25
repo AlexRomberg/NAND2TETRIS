@@ -1,0 +1,99 @@
+{
+  "DLSVersion": "2.1.6",
+  "Name": "Display",
+  "NameLocation": 1,
+  "ChipType": 0,
+  "Size": {
+    "x": 97.2,
+    "y": 49.125
+  },
+  "Colour": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1
+  },
+  "InputPins":[],
+  "OutputPins":[],
+  "SubChips":[
+    {
+      "Name":"Display 512x64",
+      "ID":1312834997,
+      "Label":"3",
+      "Position":{
+        "x":-17.39,
+        "y":-2.875
+      },
+      "OutputPinColourInfo":[],
+      "InternalData":null
+    },
+    {
+      "Name":"Display 512x64",
+      "ID":571332983,
+      "Label":"2",
+      "Position":{
+        "x":-17.39,
+        "y":-15.75
+      },
+      "OutputPinColourInfo":[],
+      "InternalData":null
+    },
+    {
+      "Name":"Display 512x64",
+      "ID":764764562,
+      "Label":"1",
+      "Position":{
+        "x":-17.39,
+        "y":-28.625
+      },
+      "OutputPinColourInfo":[],
+      "InternalData":null
+    },
+    {
+      "Name":"Display 512x64",
+      "ID":1398480335,
+      "Label":"0",
+      "Position":{
+        "x":-17.39,
+        "y":-41.5
+      },
+      "OutputPinColourInfo":[],
+      "InternalData":null
+    }
+  ],
+  "Wires":[],
+  "Displays":[
+    {
+      "SubChipID":571332983,
+      "Position":{
+        "x":0.0625,
+        "y":-5.9375
+      },
+      "Scale":1.0
+    },
+    {
+      "SubChipID":764764562,
+      "Position":{
+        "x":0.0625,
+        "y":6.0625
+      },
+      "Scale":1.0
+    },
+    {
+      "SubChipID":1398480335,
+      "Position":{
+        "x":0.0625,
+        "y":18.0625
+      },
+      "Scale":1.0
+    },
+    {
+      "SubChipID":1312834997,
+      "Position":{
+        "x":0.0625,
+        "y":-17.9375
+      },
+      "Scale":1.0
+    }
+  ]
+}

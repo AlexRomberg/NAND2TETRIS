@@ -1,0 +1,30 @@
+{
+  "DLSVersion": "2.1.6",
+  "Name": "Small Display",
+  "NameLocation": 1,
+  "ChipType": 0,
+  "Size": {
+    "x": 12.2,
+    "y": 6.25
+  },
+  "Colour": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1
+  },
+  "InputPins":[],
+  "OutputPins":[],
+  "SubChips":[],
+  "Wires":[],
+  "Displays":[
+    {
+      "SubChipID":1377843587,
+      "Position":{
+        "x":0.0,
+        "y":0.0
+      },
+      "Scale":0.125
+    }
+  ]
+}

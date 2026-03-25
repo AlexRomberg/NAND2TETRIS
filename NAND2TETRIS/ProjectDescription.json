@@ -3,7 +3,7 @@
   "DLSVersion_LastSaved": "2.1.6",
   "DLSVersion_EarliestCompatible": "2.0.0",
   "CreationTime": "2026-02-19T15:43:59.179+01:00",
-  "LastSaveTime": "2026-03-19T16:40:35.575+01:00",
+  "LastSaveTime": "2026-03-25T12:03:26.881+01:00",
   "Prefs_MainPinNamesDisplayMode": 1,
   "Prefs_ChipPinNamesDisplayMode": 1,
   "Prefs_GridDisplayMode": 1,
@@ -70,7 +70,15 @@
     "RAM16K16",
     "CPU",
     "PC0",
-    "DISPLAY TEST"
+    "DisplayRow",
+    "DisplayRow128",
+    "DisplayRow512",
+    "Display 512x8",
+    "Display 512x64",
+    "Display 128x8",
+    "Display 128x64",
+    "Display",
+    "Computer"
   ],
   "StarredList":[
     {
@@ -98,47 +106,19 @@
       "IsCollection":true
     },
     {
-      "Name":"ALU",
-      "IsCollection":false
-    },
-    {
-      "Name":"ORAM16K",
-      "IsCollection":false
-    },
-    {
-      "Name":"PC",
-      "IsCollection":false
-    },
-    {
-      "Name":"REG16",
-      "IsCollection":false
-    },
-    {
-      "Name":"ROM32K",
-      "IsCollection":false
-    },
-    {
       "Name":"DISPLAY",
       "IsCollection":true
-    },
-    {
-      "Name":"ROM16K16",
-      "IsCollection":false
-    },
-    {
-      "Name":"RAM16K16",
-      "IsCollection":false
     },
     {
       "Name":"CPU",
       "IsCollection":false
     },
     {
-      "Name":"PC0",
+      "Name":"Display",
       "IsCollection":false
     },
     {
-      "Name":"DISPLAY TEST",
+      "Name":"Computer",
       "IsCollection":false
     }
   ],
@@ -189,7 +169,7 @@
       "Name":"MUX"
     },
     {
-      "Chips":["BUZZER","ALU","CLA-ADD16","AND3-1","AND4-1","CLA-ADD","CLA-ADD16-N","D-LATCH","D-FLIP-FLOP","REG1","REG8","REG16","RAM8","1","RAM64","RAM512","RAM4K","RAM16K","ORAM256","ORAM512","ORAM4K","ORAM16K","PC","ROM32K","ROM16K16","RAM16K16","CPU"],
+      "Chips":["BUZZER","ALU","CLA-ADD16","AND3-1","AND4-1","CLA-ADD","CLA-ADD16-N","D-LATCH","D-FLIP-FLOP","REG1","REG8","REG16","RAM8","1","RAM64","RAM512","RAM4K","RAM16K","ORAM256","ORAM512","ORAM4K","ORAM16K","PC","ROM32K","ROM16K16","RAM16K16","CPU","PC0","DisplayRow","DisplayRow128","DisplayRow512","DISPLAY 512x8","Display 512x64","Display 128x8","Display 128x64","Display"],
       "IsToggledOpen":true,
       "Name":"OTHER"
     }

@@ -1,0 +1,408 @@
+{
+  "DLSVersion": "2.1.6",
+  "Name": "DISPLAY TEST",
+  "NameLocation": 0,
+  "ChipType": 0,
+  "Size": {
+    "x": 3.95,
+    "y": 2.25
+  },
+  "Colour": {
+    "r": 0.331528038,
+    "g": 0.707049251,
+    "b": 0.4838074,
+    "a": 1
+  },
+  "InputPins":[
+    {
+      "Name":"IN B",
+      "ID":2126490690,
+      "Position":{
+        "x":-12.25,
+        "y":1.5625
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    },
+    {
+      "Name":"IN A",
+      "ID":2072870699,
+      "Position":{
+        "x":-12.25,
+        "y":1.0625
+      },
+      "BitCount":8,
+      "Colour":0,
+      "ValueDisplayMode":0
+    }
+  ],
+  "OutputPins":[],
+  "SubChips":[
+    {
+      "Name":"DOT DISPLAY",
+      "ID":221487415,
+      "Label":"0",
+      "Position":{
+        "x":-7.99,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":773762349,
+      "Label":"1",
+      "Position":{
+        "x":-4.365,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":871991450,
+      "Label":"2",
+      "Position":{
+        "x":-0.74,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":742301876,
+      "Label":"3",
+      "Position":{
+        "x":2.885,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1134770651,
+      "Label":"4",
+      "Position":{
+        "x":6.51,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":2063727433,
+      "Label":"5",
+      "Position":{
+        "x":10.135,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1670385112,
+      "Label":"6",
+      "Position":{
+        "x":13.76,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":216026440,
+      "Label":"7",
+      "Position":{
+        "x":17.385,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1783414403,
+      "Label":"8",
+      "Position":{
+        "x":21.01,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1170725073,
+      "Label":"9",
+      "Position":{
+        "x":24.635,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1867812584,
+      "Label":"10",
+      "Position":{
+        "x":28.26,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1607991389,
+      "Label":"11",
+      "Position":{
+        "x":31.885,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":651528213,
+      "Label":"12",
+      "Position":{
+        "x":35.51,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":894957733,
+      "Label":"13",
+      "Position":{
+        "x":39.135,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1755963829,
+      "Label":"14",
+      "Position":{
+        "x":42.76,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":180303987,
+      "Label":"15",
+      "Position":{
+        "x":46.385,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1436730811,
+      "Label":"16",
+      "Position":{
+        "x":50.01,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1743546042,
+      "Label":"17",
+      "Position":{
+        "x":53.635,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1225861171,
+      "Label":"18",
+      "Position":{
+        "x":57.26,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1089197376,
+      "Label":"19",
+      "Position":{
+        "x":60.885,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":199208920,
+      "Label":"20",
+      "Position":{
+        "x":64.51,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1380601857,
+      "Label":"21",
+      "Position":{
+        "x":68.135,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":156029810,
+      "Label":"22",
+      "Position":{
+        "x":71.76,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1351009964,
+      "Label":"23",
+      "Position":{
+        "x":75.385,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":65169287,
+      "Label":"24",
+      "Position":{
+        "x":79.01,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1050708763,
+      "Label":"25",
+      "Position":{
+        "x":82.635,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1008247300,
+      "Label":"26",
+      "Position":{
+        "x":86.26,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":71654419,
+      "Label":"27",
+      "Position":{
+        "x":89.885,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":1119639321,
+      "Label":"28",
+      "Position":{
+        "x":93.51,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":988186392,
+      "Label":"29",
+      "Position":{
+        "x":97.135,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":2044783621,
+      "Label":"30",
+      "Position":{
+        "x":100.76,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"DOT DISPLAY",
+      "ID":480894269,
+      "Label":"31",
+      "Position":{
+        "x":104.385,
+        "y":0.9375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":6}],
+      "InternalData":null
+    },
+    {
+      "Name":"ORAM4K",
+      "ID":1294737655,
+      "Label":"",
+      "Position":{
+        "x":-10.2275,
+        "y":-0.4375
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":397788791},{"PinColour":0,"PinID":127122747}],
+      "InternalData":null
+    }
+  ],
+  "Wires":[],
+  "Displays":[]
+}

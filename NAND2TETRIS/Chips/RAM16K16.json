@@ -18,7 +18,7 @@
       "Name":"IN B",
       "ID":1539633137,
       "Position":{
-        "x":-7.0,
+        "x":-8.125,
         "y":0.75
       },
       "BitCount":8,
@@ -29,7 +29,7 @@
       "Name":"IN A",
       "ID":215343867,
       "Position":{
-        "x":-7.0,
+        "x":-8.125,
         "y":0.25
       },
       "BitCount":8,
@@ -40,7 +40,7 @@
       "Name":"WRITE",
       "ID":156250797,
       "Position":{
-        "x":-7.0,
+        "x":-8.125,
         "y":-0.25
       },
       "BitCount":1,
@@ -51,7 +51,7 @@
       "Name":"ADDR B",
       "ID":750508249,
       "Position":{
-        "x":-7.0,
+        "x":-8.125,
         "y":-0.875
       },
       "BitCount":8,
@@ -62,7 +62,7 @@
       "Name":"ADDR A",
       "ID":850479851,
       "Position":{
-        "x":-7.0,
+        "x":-8.125,
         "y":-3.9375
       },
       "BitCount":8,
@@ -73,7 +73,7 @@
       "Name":"CLOCK",
       "ID":1655702646,
       "Position":{
-        "x":-7.0,
+        "x":-8.125,
         "y":-4.4375
       },
       "BitCount":1,
@@ -148,6 +148,28 @@
         "y":-4.3125
       },
       "OutputPinColourInfo":[{"PinColour":4,"PinID":484979696}],
+      "InternalData":null
+    },
+    {
+      "Name":"AND",
+      "ID":1660389487,
+      "Label":"",
+      "Position":{
+        "x":-6.3275,
+        "y":-0.375
+      },
+      "OutputPinColourInfo":[{"PinColour":4,"PinID":2134291871}],
+      "InternalData":null
+    },
+    {
+      "Name":"NOR",
+      "ID":1593521616,
+      "Label":"",
+      "Position":{
+        "x":-3.2025,
+        "y":-4.875
+      },
+      "OutputPinColourInfo":[{"PinColour":4,"PinID":1831143895}],
       "InternalData":null
     }
   ],
@@ -463,20 +485,6 @@
     {
       "SourcePinAddress":{
         "PinID":0,
-        "PinOwnerID":156250797
-      },
-      "TargetPinAddress":{
-        "PinID":883046659,
-        "PinOwnerID":1276956649
-      },
-      "ConnectionType":0,
-      "ConnectedWireIndex":-1,
-      "ConnectedWireSegmentIndex":-1,
-      "Points":[{"x":0.0,"y":0.0},{"x":-5.875,"y":-0.25},{"x":-5.875,"y":-0.0625},{"x":-3.6875,"y":-0.0625},{"x":-3.6875,"y":-0.125},{"x":0.0,"y":0.0}]
-    },
-    {
-      "SourcePinAddress":{
-        "PinID":0,
         "PinOwnerID":750508249
       },
       "TargetPinAddress":{
@@ -529,6 +537,76 @@
       "ConnectedWireIndex":-1,
       "ConnectedWireSegmentIndex":-1,
       "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":2134291871,
+        "PinOwnerID":1660389487
+      },
+      "TargetPinAddress":{
+        "PinID":883046659,
+        "PinOwnerID":1276956649
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":-5.875,"y":-0.375},{"x":-5.875,"y":-0.0625},{"x":-3.6875,"y":-0.0625},{"x":-3.6875,"y":-0.125},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":156250797
+      },
+      "TargetPinAddress":{
+        "PinID":893387216,
+        "PinOwnerID":1660389487
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":250421197,
+        "PinOwnerID":944394693
+      },
+      "TargetPinAddress":{
+        "PinID":1326216013,
+        "PinOwnerID":1593521616
+      },
+      "ConnectionType":1,
+      "ConnectedWireIndex":5,
+      "ConnectedWireSegmentIndex":1,
+      "Points":[{"x":-3.6875,"y":-4.1875},{"x":-3.6875,"y":-4.75},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":2018658147,
+        "PinOwnerID":944394693
+      },
+      "TargetPinAddress":{
+        "PinID":658950579,
+        "PinOwnerID":1593521616
+      },
+      "ConnectionType":1,
+      "ConnectedWireIndex":6,
+      "ConnectedWireSegmentIndex":1,
+      "Points":[{"x":-3.8125,"y":-4.4375},{"x":-3.8125,"y":-5.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":1831143895,
+        "PinOwnerID":1593521616
+      },
+      "TargetPinAddress":{
+        "PinID":1423575222,
+        "PinOwnerID":1660389487
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":-2.75,"y":-4.875},{"x":-2.75,"y":-5.1875},{"x":-6.8125,"y":-5.1875},{"x":-6.8125,"y":-0.5},{"x":0.0,"y":0.0}]
     }
   ],
   "Displays": null
