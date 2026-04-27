@@ -3,7 +3,7 @@ Implementation of the nand 2 tetris project in the [Digital Logic Sim of Sebasti
 
 ## How to run it
 On MacOS install the Digital Logic Sim and creat a project.
-Close the simulator and make shure the folder `~/Library/Application\ Support/com.DefaultCompany.2DProject/Projects/` exists.
+Close the simulator and make sure the folder `~/Library/Application\ Support/com.DefaultCompany.2DProject/Projects/` exists.
 
 Now you can copy the folder NAND2TETRIS to that folder or just run:
 ```sh
